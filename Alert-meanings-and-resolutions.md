@@ -4,6 +4,8 @@ FlightAssistant includes an alert system to help situational awareness. Some ale
 
 Here's a list of all alerts, their meanings and procedures on resolving them:
 
+## Regular alerts
+
 ### `STALL`
 The player is in an aerodynamic stall and losing altitude. Pitch must be decreased to horizon level until the alert disappears.
 
@@ -52,3 +54,9 @@ After 10 seconds, if alert is still present:
 - Fireworks: Usage allowed
 - Reconnect: Consider
 ```
+
+## Computer & Indicator Fault alerts
+
+In FlightAssistant, a bug may cause a system to fail. In this case, the system will be shut down and an alert will be displayed. Such malfunctions may lead to protections being lost or other systems being in a degraded state.
+
+WIP
