@@ -57,6 +57,29 @@ After 10 seconds, if alert is still present:
 
 ## Computer & Indicator Fault alerts
 
-In FlightAssistant, a bug may cause a system to fail. In this case, the system will be shut down and an alert will be displayed. Such malfunctions may lead to protections being lost or other systems being in a degraded state.
+In FlightAssistant, a bug may cause a system to fail. In this case, the system will be shut down and an alert will be displayed. Such malfunctions may lead to protections and alerts being lost or other systems being in a degraded state.
 
-WIP
+General computer fault procedure:
+```
+- Execute command: /flightassistant reset computers faulted
+
+If unsuccessful:
+- Execute command: /flightassistant reset computers all
+
+If unsuccessful:
+LAND ASAP
+
+After landing:
+- Game log: preserve
+Report issue on Discord or issue tracker, attach game log
+```
+
+General indicator fault procedure:
+```
+- Execute command: /flightassistant reset indicators
+Use Debug screen to access lost information
+
+After landing:
+- Game log: preserve
+Report issue on Discord or issue tracker, attach game log
+```
