@@ -12,7 +12,7 @@ This wiki will walk you through some technical details, meanings and procedures.
 
 ### Table of contents:
 
-- [Alert meanings and resolutions](Alert-meanings-and-resolutions.md)
-- [Automation systems](Automation-systems.md)
-- [Performance recommendations](Performance-recommendations.md)
-- [Terms and abbreviations](Terms-and-abbreviations.md)
+- [Alert meanings and resolutions](Alert-meanings-and-resolutions)
+- [Automation systems](Automation-systems)
+- [Performance recommendations](Performance-recommendations)
+- [Terms and abbreviations](Terms-and-abbreviations)
