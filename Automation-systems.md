@@ -79,9 +79,7 @@ Autopilot follows the flight directors' commands, although these systems can be 
 The lateral (horizontal) and vertical modes will display in the bottom middle of the HUD:
 * Vertical
   * `LAND` - Landing mode is engaged, ground is detected at this altitude
-  * `ALT` or `P. ALT` (A/P ON) - This autopilot is maintaining this altitude. The `P.` prefix means that the altitude was received from the flight plan.
-  * `ALT` or `P. ALT` (A/P OFF) - This is the current target altitude. The `P.` prefix means that the altitude was received from the flight plan.
-  * `ALT*` or `P. ALT*` (A/P only) - The autopilot is about to reach the target altitude. The `P.` prefix means that the altitude was received from the flight plan.
+  * `ALT` or `P. ALT` - This is the current target altitude. The `P.` prefix means that the altitude was received from the flight plan.
   * `CLB` or `P. CLB` - The autopilot is climbing to reach the target altitude. The `P.` prefix means that the altitude was received from the flight plan.
   * `DES` or `P. DES` - The autopilot is descending to reach the target altitude. The `P.` prefix means that the altitude was received from the flight plan.
   * No text - Either flight directors or autopilot are not engaged, or there's no information on where to go on the vertical axis
