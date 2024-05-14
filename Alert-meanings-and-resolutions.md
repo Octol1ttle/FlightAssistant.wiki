@@ -30,8 +30,26 @@ Auto-firework is currently off. The alert will flash and a short warning sound w
 ### `REACHED MINIMUMS`
 The player has reached their minimum descent altitude while on approach. At this point, a decision must be made: continue landing if the target is in clear sight and reachable, or go around.
 
+### `F/CTL ALTN LAW (PROT LOST)`
+A system failure has caused a degradation in flight protections. The exact protections lost depend on which system has failed. See `General computer fault procedure`. While in Alternate Law, autoflight systems will be unavailable.
+
 ### `ELYTRA HEALTH LOW`
 The player's Elytra is at or below 5% durability. An emergency landing must be performed, and the Elytra should be replaced.
+
+### `UNLOADED CHUNK`
+The chunk the player is currently in has not loaded yet. This may be caused by an unstable Internet connection or server lag.  
+Procedures:
+```
+If terrain clearance is uncertain:
+- Pitch: No lower than 10 degrees UP
+- Fireworks: Use sparingly
+
+After 5 seconds, if alert is still present:
+Turn around to the nearest known loaded chunk
+
+After 10 seconds, if alert is still present:
+- Reconnect: Consider
+```
 
 ### `APPROACHING VOID DAMAGE LEVEL`
 The player is at or less than 8 blocks above the Void. The player must immediately apply thrust (e.g. fireworks) to avoid death.
@@ -61,10 +79,7 @@ In FlightAssistant, a bug may cause a system to fail. In this case, the system w
 
 General computer fault procedure:
 ```
-- Execute command: /flightassistant reset computers faulted
-
-If unsuccessful:
-- Execute command: /flightassistant reset computers all
+- Execute command: /flightassistant reset computers
 
 If unsuccessful:
 LAND ASAP
