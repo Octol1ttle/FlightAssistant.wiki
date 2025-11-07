@@ -193,3 +193,29 @@ All pitch protections are unavailable. The maximum recommended *positive* pitch 
 
 The alert will disappear once the Air Data Computer, Pitch Computer and Flight Protections Computer are all enabled and not faulted.
 
+### `F/PLAN` (Flight plan)
+
+#### `ARRIVAL ELEV DISAGREE`
+
+Full text:
+```
+F/PLAN ARRIVAL ELEV DISAGREE
+ G/S UNRELIABLE
+ -AUTOPILOT: DO NOT USE
+```
+
+Appears when the entered arrival elevation doesn't match the factual elevation at the highest point at the entered arrival coordinates. The glide slope produced by the flight plan system will always use the entered elevation. Because of that, the glide slope is considered unreliable and should not be followed. The autopilot will follow the incorrect glide slope when in `G/S` vertical mode, so it should not be used either.
+
+The only safe landing conditions are visual conditions where the arrival point can be seen clearly.
+
+The alert will disappear once the correct arrival elevation has been entered, or it is impossible to determine the factual elevation.
+
+#### `DEPART ELEV DISAGREE`
+
+Full text: `F/PLAN DEPARTURE ELEV DISAGREE`
+
+Appears when the entered arrival elevation doesn't match the factual elevation at the highest point at the entered arrival coordinates. The glide slope produced by the flight plan system will always use the entered elevation. Because of that, the glide slope is considered unreliable and should not be followed. The autopilot will follow the incorrect glide slope when in `G/S` vertical mode, so it should not be used either.
+
+The only safe landing conditions are visual conditions where the arrival point can be seen clearly.
+
+The alert will disappear once the correct arrival elevation has been entered, or it is impossible to determine the factual elevation.
