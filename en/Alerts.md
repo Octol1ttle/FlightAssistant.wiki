@@ -1,5 +1,3 @@
-# Alerts
-
 ## Introduction
 
 During gameplay, FlightAssistant runs a variety of safety and consistency checks. If a check does not pass, an alert is triggered.
