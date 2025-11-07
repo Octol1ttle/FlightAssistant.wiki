@@ -1,5 +1,3 @@
-# Installation
-
 FlightAssistant is available on Fabric, Forge (1.20.1) and NeoForge (1.21.1). If your launcher has a built-in mod downloader, please use it, as it will take care of dependencies automatically. Otherwise, you can download FlightAssistant on these platforms:
 * Modrinth: https://modrinth.com/mod/flightassistant
 * GitHub (stable releases): https://github.com/Octol1ttle/FlightAssistant/releases
