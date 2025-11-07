@@ -18,9 +18,9 @@ Full text: `ALERT SYS FAULT (SOME ALERTS LOST)`
 
 Appears when there's a fault within the alert system. Details about the fault can be found in the Log. This issue can sometimes be rectified by resetting the Alert Computer.
 
-### AUTO FLT (Autoflight)
+### `AUTO FLT` (Autoflight)
 
-#### AP OFF
+#### `AP OFF`
 
 There are two variations of this alert:
 
@@ -44,7 +44,7 @@ The alert will stay and sound continuously until one of the following occurs:
 * The player holds down the Global Automation Override keybind
 * The player re-enables the autopilot
 
-#### A/THR OFF
+#### `A/THR OFF`
 
 Full text: `AUTO FLT A/THR OFF`
 
@@ -55,7 +55,7 @@ Appears when the autothrust has been disconnected because of one of the followin
 
 The alert will stay until the player either re-enables the autothrust or makes a manual thrust input using the keybinds (check the Controls menu)
 
-#### HDG CTL FAULT
+#### `HDG CTL FAULT`
 
 Full text: `AUTO FLT HDG CTL FAULT`
 
@@ -63,7 +63,7 @@ Appears when the Heading Computer has encountered a fault and is no longer able 
 
 The alert will disappear when the Heading Computer is reset, although it may reappear later.
 
-#### PITCH CTL FAULT
+#### `PITCH CTL FAULT`
 
 Full text: `AUTO FLT PITCH CTL FAULT`
 
@@ -71,7 +71,7 @@ Appears when the Pitch Computer has encountered a fault and is no longer able to
 
 The alert will disappear when the Pitch Computer is reset, although it may reappear later.
 
-#### ROLL CTL FAULT
+#### `ROLL CTL FAULT`
 
 Full text: `AUTO FLT ROLL CTL FAULT`
 
@@ -79,10 +79,117 @@ Appears when the Roll Computer has encountered a fault and is no longer able to 
 
 The alert will disappear when the Roll Computer is reset, although it may reappear later.
 
-#### SYS FAULT
+#### `SYS FAULT`
 
 Full text: `AUTO FLT SYS FAULT`
 
 Appears when the Auto Flight Computer has encountered a fault. Autothrust and autopilot are disconnected, but flight protections are still available.
 
 The alert will disappear when the Auto Flight Computer is reset, although it may reappear later.
+
+### `ELYTRA`
+
+#### `CRIT DURABILITY`
+
+Full text: `ELYTRA CRIT DURABILITY`
+
+Appears when the approximate flight time before the Elytra durability is fully depleted is less than 30 seconds.
+
+The alert will disappear when the elytra is repaired.
+
+#### `LOW DURABILITY`
+
+Full text: `ELYTRA LOW DURABILITY`
+
+Appears when the approximate flight time before the Elytra durability is fully depleted is less than 90 seconds (01:30).
+
+The alert will disappear when the elytra is repaired.
+
+#### `STATUS FAULT`
+
+Full text: `ELYTRA STATUS FAULT`
+
+Appears when the Elytra Status Computer has encountered a fault. Elytra durability will not be shown, and durability alerts will not be available. Automatic Elytra opening and closing is not available.
+
+The alert will disappear when the Elytra Status Computer is reset, although it may reappear later.
+
+### `FRWK` (Firework)
+
+#### `MAIN HAND EXPLOSIVE`
+
+Full text: `FRWK MAIN HAND EXPLOSIVE`
+
+Appears when the firework(s) held in the main hand are explosive.
+
+The alert will disappear once the fireworks are removed or replaced with non-explosive ones.
+
+#### `OFF HAND EXPLOSIVE`
+
+Full text: `FRWK OFF HAND EXPLOSIVE`
+
+Appears when the firework(s) held in the offhand are explosive.
+
+The alert will disappear once the fireworks are removed or replaced with non-explosive ones.
+
+#### `NO RESPONSE`
+
+Full text: `FRWK NO RESPONSE`
+
+Appears when a firework has been used (either by automation or by the player), but it didn't produce a boost within 1.5 seconds
+
+The alert will disappear once a firework starts boosting the player.
+
+#### `SLOW RESPONSE`
+
+Full text: `FRWK SLOW RESPONSE`
+
+Appears when the average response time of fireworks is more than 0.5 seconds.
+
+The alert will disappear once the average response time falls below 0.5 seconds.
+
+#### `FRWK SYS FAULT`
+
+Full text: `FRWK SYS FAULT`
+
+Appears when the Firework Computer has encountered a fault. Firework protections are unavailable and fireworks cannot be used as a thrust source for automation.
+
+The alert will disappear when the Firework Computer is reset, although it may reappear later.
+
+### `F/CTL` (Flight controls)
+
+#### `PITCH LIMIT FAULT`
+
+Full text:
+```
+F/CTL PITCH LIMIT FAULT
+ -AUTOMATION OVERRIDE: USE
+```
+
+Appears when the Pitch Computer has encountered a fault and is no longer able to provide and enforce pitch limits.
+
+In some cases it is possible that pitch limits will stop updating, but will still be enforced, severely affecting the player's ability to maneuver. In this case, the Global Automation Override keybind should be held until the alert is resolved.
+
+The alert will disappear when the Pitch Computer is reset, although it may reappear later.
+
+#### `PROTECT LOST`
+
+Full text:
+```
+F/CTL PROTECT LOST
+ -AIR DATA: OFF THEN ON
+ -PITCH SYS: OFF THEN ON
+ -PROT SYS: OFF THEN ON
+ MAX PITCH: 45* UP
+ MIN PITCH: 35* DOWN
+ MANEUVER WITH CARE
+```
+
+Appears when at least one of these computers has been disabled or encountered a fault:
+- Air Data Computer
+- Pitch Computer
+- Flight Protections Computer
+
+All pitch protections are unavailable. The maximum recommended *positive* pitch is 45* - this avoids stalls. The maximum recommended *negative* is 35* - this avoids unsafe descent rates. Maneuvers should be performed with care.
+
+The alert will disappear once the Air Data Computer, Pitch Computer and Flight Protections Computer are all enabled and not faulted.
+
