@@ -212,7 +212,7 @@ The alert will disappear once the correct arrival elevation has been entered, or
 
 #### `DEPART ELEV DISAGREE`
 
-Full text: `F/PLAN DEPARTURE ELEV DISAGREE`
+Full text: `F/PLAN DEPART ELEV DISAGREE`
 
 Appears when the entered departure elevation doesn't match the factual elevation at the highest point at the entered departure coordinates.
 
