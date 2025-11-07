@@ -5,6 +5,7 @@
 * [Home](Home)
 * [Installation](Installation)
 * [HUD](HUD)
+* [Alerts](Alerts)
 
 ## Russian (русский)
 
