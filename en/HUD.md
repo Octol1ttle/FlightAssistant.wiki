@@ -1,5 +1,3 @@
-# The HUD (heads-up display)
-
 ## Introduction
 
 One of the first features you will see is the HUD:
