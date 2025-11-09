@@ -8,7 +8,7 @@ Alerts can be hidden and made visible again using keybinds (check the Controls m
 
 ## List of alerts
 
-The following is a list of alerts in alphabetic order, sorted by category. Explanations and resolution guides will be provided for each alert.
+The following is a list of alerts in alphabetic order (with some exceptions), sorted by category. Explanations and resolution guides will be provided for each alert.
 
 ### ALERT
 
@@ -95,15 +95,11 @@ Full text: `ELYTRA CRIT DURABILITY`
 
 Appears when the approximate flight time before the Elytra durability is fully depleted is less than 30 seconds.
 
-The alert will disappear when the elytra is repaired.
-
 #### `LOW DURABILITY`
 
 Full text: `ELYTRA LOW DURABILITY`
 
 Appears when the approximate flight time before the Elytra durability is fully depleted is less than 90 seconds (01:30).
-
-The alert will disappear when the elytra is repaired.
 
 #### `STATUS FAULT`
 
@@ -121,15 +117,11 @@ Full text: `FRWK MAIN HAND EXPLOSIVE`
 
 Appears when the firework(s) held in the main hand are explosive.
 
-The alert will disappear once the fireworks are removed or replaced with non-explosive ones.
-
 #### `OFF HAND EXPLOSIVE`
 
 Full text: `FRWK OFF HAND EXPLOSIVE`
 
 Appears when the firework(s) held in the offhand are explosive.
-
-The alert will disappear once the fireworks are removed or replaced with non-explosive ones.
 
 #### `NO RESPONSE`
 
@@ -144,8 +136,6 @@ The alert will disappear once a firework starts boosting the player.
 Full text: `FRWK SLOW RESPONSE`
 
 Appears when the average response time of fireworks is more than 0.5 seconds.
-
-The alert will disappear once the average response time falls below 0.5 seconds.
 
 #### `FRWK SYS FAULT`
 
@@ -217,3 +207,177 @@ Full text: `F/PLAN DEPART ELEV DISAGREE`
 Appears when the entered departure elevation doesn't match the factual elevation at the highest point at the entered departure coordinates.
 
 The alert will disappear once the correct departure elevation has been entered, or it is impossible to determine the factual elevation.
+
+#### `DESCENT TOO STEEP`
+
+Full text: `F/PLAN DESCENT TOO STEEP`
+
+Appears when there's a descent steeper than 35 degrees entered in the flight plan.
+
+#### `OBSTACLES ON PATH`
+
+Full text: `F/PLAN OBSTACLES ON PATH`
+
+Appears when there are obstacles on the path entered in the flight plan.
+
+#### `SYS FAULT`
+
+Full text: `F/PLAN SYS FAULT`
+
+Appears when the Flight Plan Computer has encountered a fault. The flight plan will not automatically progress. Automatic takeoffs, landings and go-arounds are unavailable. Time from target waypoint will not be calculated.
+
+The alert will disappear when the Flight Plan Computer is reset, although it may reappear later.
+
+### `GPWS` (Ground Proximity Warning System)
+
+#### `BELOW G/S`
+
+There are two variations of this alert:
+
+1. Caution (slowly blinking caution text color, quiet and infrequent "GLIDE SLOPE" voice)
+
+Appears when the player has descended more than 5 blocks below the glide slope.
+
+2. Warning (frequently blinking warning text color, loud and frequent "GLIDE SLOPE" voice)
+
+Appears when the player is closer to the ground than to the glide slope, or when the player is below minimums and glide slope deviation is more than 2.5 blocks.
+
+#### `DON'T SINK`
+
+Appears when the player starts descending during takeoff or go-around
+
+#### `FAULT`
+
+Full text: `GPWS FAULT`
+
+Appears when the Ground Proximity Computer has encountered a fault. Ground proximity alerts are not available. Radar altitude will not be calculated.
+
+#### `MINIMUMS REACHED`
+
+Full text: `GPWS MINIMUMS REACHED`
+
+Appears when the player has descended below minimums during landing.
+
+The alert will disappear once the flight plan is no longer in the landing phase.
+
+#### `PULL UP`
+
+Appears when the player is about to strike terrain and receive serious damage.
+
+#### `SINK RATE`
+
+Appears when the player is descending too quickly (more than 10 blocks per second), and accumulating fall damage by doing so, close to the ground
+
+#### `TERRAIN AHEAD`
+
+Appears when the player is moving in the direction of terrain with enough speed to experience kinetic damage.
+
+### `NAV` (Navigation)
+
+#### `AIR DATA FAULT`
+
+Full text: `NAV AIR DATA FAULT`
+
+Appears when the Air Data Computer has encountered a fault. Most systems are no longer available, although the HUD will continue to display reliable information.
+
+The alert will disappear when the Air Data Computer is reset, although it may reappear later.
+
+#### `APPR.ING VOID DMG ALT`
+
+Full text: `NAV APPR.ING VOID DMG ALT`
+
+Appears when the player is less than 16 blocks above the void damage altitude.
+
+#### `REACHED VOID DMG ALT`
+
+Full text: `NAV REACHED VOID DMG ALT`
+
+Appears when the player is less than 1 block above the void damage altitude.
+
+#### `CHUNK STATUS FAULT`
+
+Full text: `NAV CHUNK STATUS FAULT`
+
+Appears when the Chunk Status Computer has encountered a fault. Chunk loading alerts are unavailable.
+
+The alert will disappear when the Chunk Status Computer is reset, although it may reappear later.
+
+#### `NO CHUNKS LOADED`
+
+Full text: `NAV NO CHUNKS LOADED`
+
+Appears when there are no chunks loaded in a 3x3 area around the player and at least one chunk not loaded in a 7x7 area around the player
+
+#### `SLOW CHUNK LOADING`
+
+Full text: `NAV SLOW CHUNK LOADING`
+
+Appears when there is at least one chunk not loaded in a 7x7 area around the player.
+
+#### `VOID PROX FAULT`
+
+Full text: `NAV VOID PROX FAULT`
+
+Appears when the Void Proximity Computer has encountered a fault. Void proximity alerts and protections are unavailable.
+
+The alert will disappear when the Void Proximity Computer is reset, although it may reappear later.
+
+### `STALL`
+
+#### `DETECT FAULT`
+
+Full text: `STALL DETECT FAULT`
+
+Appears when the Stall Computer has encountered a fault. Stall alerts and protections are unavailable.
+
+The alert will disappear when the Stall Computer is reset, although it may reappear later.
+
+#### `STALL`
+
+There are two variations of this alert:
+
+1. Caution (slowly blinking caution text color, stick shaker noise)
+
+Appears when the angle of attack has exceeded 90 degrees.
+
+2. Warning (frequently blinking warning text color, "STALL" voice followed by cricket)
+
+Appears when the angle of attack is higher than 90 degrees and the player is descending too quickly and accumulating fall damage by doing so.
+
+### `THRUST`
+
+#### `SYS FAULT`
+
+Full text: `THRUST SYS FAULT`
+
+Appears when the Thrust Computer has encountered a fault. Automatic thrust management and protections related to thrust are unavailable.
+
+The alert will disappear when the Thrust Computer is reset, although it may reappear later.
+
+#### `LOCKED`
+
+Full text:
+```
+THRUST LOCKED
+ -THR CTRL KEYS: USE
+```
+
+Appears when the Thrust Computer was controlling thrust, but is no longer doing so. The thrust is locked in the position last commanded by the Thrust Computer.
+
+The player should use the thrust control keybinds (check the Controls menu) to set the desired thrust.
+
+#### `NO SRC AVAIL`
+
+Full text: `THRUST NO SRC AVAIL`
+
+Appears when thrust above or below idle is commanded, but no thrust source is available to satisfy the command.
+
+#### `REVERSE NOT SUPPORTED`
+
+Full text:
+```
+THRUST REVERSE NOT SUPPORTED
+ -THR: SET FORWARD
+```
+
+Appears when reverse thrust is commanded, but the active thrust source does not support reverse thrust. The thrust should be set to idle or above idle.
