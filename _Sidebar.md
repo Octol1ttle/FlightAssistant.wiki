@@ -6,7 +6,7 @@
 * [Installation](Installation)
 * [HUD](HUD)
 * [Alerts](Alerts)
-* [Flight protections](Flight protections)
+* [Flight protections](Flight-protections)
 
 ## Russian (русский)
 
