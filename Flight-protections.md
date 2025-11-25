@@ -1,12 +1,13 @@
 ## Introduction
 
-FlightAssistant offers a suite of flight protections that are aimed to prevent significant damage while still maintaining high maneuverability.
+FlightAssistant provides a suite of **flight protections** designed to prevent serious damage while preserving high maneuverability.
 
-As with all other features, flight protections are configurable. All flight protections can be disabled in case they are too intrusive.
+As with all other features, protections are fully configurable. Any protection can be disabled if it feels intrusive.
 
-Flight protections are disabled by default if the player is invulnerable (e.g. in Creative mode).
+Protections are **automatically disabled** when the player is invulnerable (e.g., Creative Mode).
 
-It is possible to temporarily override flight protections with a keybind (`Left Alt` by default)
+All protections can be **temporarily overridden** using a keybind  
+(default: **Left Alt**).
 
 ## List of flight protections
 
@@ -15,38 +16,40 @@ It is possible to temporarily override flight protections with a keybind (`Left 
 #### Automatic elytra deployment
 Config screen option name: `Automatically open Elytra`
 
-If the player is not in Creative mode, is wearing an elytra and is significantly above the ground, the elytra will be opened automatically.
+If the player is not in Creative Mode, is wearing an Elytra, and is sufficiently above the ground, the Elytra will open automatically.
 
 ### Stall protections
 
 #### Pitch limiting
 Config screen option name: `Limit pitch to prevent stalls`
 
-Pitch is limited automatically based on the player's air speed and angle of attack to prevent stalling. The limit is represented by downwards-facing colored arrows.
+Pitch is automatically limited based on the player’s airspeed and angle of attack to prevent stalls.  
+The limit is displayed using **downward-facing colored arrows**.
 
 #### Automatic thrust increase
 Config screen option name: `Automatically increase thrust to recover from stalls`
 
-When the player is in a deep stall, maximum thrust is applied and locked automatically.
+When the player enters a deep stall, **maximum thrust is automatically applied and locked**.
 
 ### Void damage protections
 
 #### Pitch limiting
 Config screen option name: `Limit pitch above the void`
 
-Pitch is limited automatically based on the player's vertical speed and their distance from void damage altitude. The limit is represented by upwards-facing colored arrows.
+Pitch is automatically limited based on vertical speed and distance from the void damage altitude.  
+The limit is displayed using **upward-facing colored arrows**.
 
 #### Automatic thrust increase
 Config screen option name: `Automatically increase thrust to escape the void`
 
-When the player is at or below the void damage altitude, maximum thrust is applied and locked automatically.
+When the player is at or below the void damage altitude, **maximum thrust is automatically applied and locked**.
 
 #### Automatic pitch increase
 Config screen option name: `Automatically raise pitch to escape the void`
 
 Depends on: `Automatically increase thrust to escape the void`
 
-When the player is at or below the void damage altitude and maximum thrust is available, pitch is raised to begin recovery.
+If the player is at or below void damage altitude and maximum thrust is available, pitch is automatically raised to begin recovery.
 
 ### Ground proximity protections
 
@@ -55,29 +58,29 @@ When the player is at or below the void damage altitude and maximum thrust is av
 ##### Pitch limiting
 Config screen option name: `Limit pitch when sink rate is excessive`
 
-When excessive sink rate is detected (alert `SINK RATE`), pitch is limited at the current position.
+When excessive sink rate is detected (alert: `SINK RATE`), pitch is limited at the current position.
 
 ##### Thrust reduction
 Config screen option name: `Automatically reduce thrust when sink rate is excessive`
 
-When excessive sink rate is detected and the player starts approaching the ground (alert `PULL UP`), idle thrust is automatically set and locked.
+When excessive sink rate is detected and the player is within 3 seconds before collision (alert: `PULL UP`), **idle thrust is automatically set and locked**.
 
 ##### Pitch increase
 Config screen option name: `Automatically raise pitch to recover from excessive sink rate`
 
-When excessive sink rate is detected and the player is dangerously close to the ground, pitch is raised rapidly to begin recovery.
+When excessive sink rate is detected and the player is within less than a second before collision, pitch is raised rapidly to begin recovery.
 
 #### Obstacles
 
 ##### Pitch limiting
 Config screen option name: `Limit pitch when terrain is detected`
 
-When terrain is detected nearby (alert `TERRAIN AHEAD`), pitch is limited at the current position.
+When nearby terrain is detected (alert: `TERRAIN AHEAD`), pitch is limited at the current position.
 
 ##### Thrust reduction
 Config screen option name: `Automatically reduce thrust when terrain is detected`
 
-When the player starts approaching terrain (alert `PULL UP`), idle thrust is automatically set and locked.
+When the player begins approaching terrain (alert: `PULL UP`), **idle thrust is automatically set and locked**.
 
 ##### Pitch increase
 Config screen option name: `Automatically raise pitch to recover to escape from terrain`
@@ -89,9 +92,9 @@ When the player is dangerously close to terrain, pitch is raised rapidly to begi
 #### Lock explosive fireworks
 Config screen option name: `Lock explosive fireworks`
 
-When the player is holding explosive fireworks, firework activation is blocked for the hand they are held in.
+If the player is holding explosive fireworks, firework activation is **blocked** for the hand holding them.
 
 #### Lock fireworks near terrain
 Config screen option name: `Lock explosive fireworks`
 
-When the player is near terrain such that they would collide with it within 3 seconds of flight, firework activation is blocked
+If the player is close enough to terrain that a collision would occur within **3 seconds of flight**, firework activation is automatically blocked.
