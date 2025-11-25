@@ -1,14 +1,19 @@
 ## Introduction
 
-One of the first features you will see is the HUD:
+One of the first features you will notice is the **HUD**:
 
 <img src="img/hud/full_screenshot.png" alt="Screenshot of the HUD">
 
-The HUD consists of multiple *displays*, each one of them can be disabled or configured separately
+The HUD is made up of multiple *displays*, each of which can be configured or disabled individually.
 
-This screenshot showcases a player with an active flight plan using all of the automation features. Some indicators only appear in specific circumstances.
+This screenshot shows a player with an active flight plan and all automation features enabled. Some indicators only appear under specific circumstances.
 
-There are 3 HUD layouts: Not flying (without elytra), Not flying (with elytra equipped), Flying. For each layout you can customize HUD size, colors, and which displays should be enabled.
+There are three HUD layouts:
+1. **Not flying (without elytra)**
+2. **Not flying (with elytra equipped)**
+3. **Flying**
+
+For each layout, you can customize the HUD size, colors, and which displays are enabled.
 
 ## Displays
 
@@ -16,7 +21,8 @@ There are 3 HUD layouts: Not flying (without elytra), Not flying (with elytra eq
 
 <img src="img/hud/speed_display.png" alt="The airspeed display">
 
-Shows the current airspeed. Because Minecraft does not simulate "air", it is assumed that air direction is opposite of velocity direction, therefore the display indicates *forward speed*. The number above the scale is shown when the autothrust is enabled and is the *target airspeed*
+Shows the current airspeed. Because Minecraft does not simulate actual airflow, the mod assumes the air direction is opposite of the player's velocity, so this display represents *forward speed*.  
+When autothrust is enabled, the number above the scale shows the *target airspeed*.
 
 ### Automation modes display
 
@@ -24,97 +30,124 @@ Shows the current airspeed. Because Minecraft does not simulate "air", it is ass
 
 Shows the currently active automation modes. From left to right:
 
-1. *Thrust mode*. In this example the current mode is `SPEED`, that means the autothrust is trying to maintain a specific airspeed
-2. *Vertical mode*. In this example the current mode is `CLIMB`, that means the autopilot is climbing (gaining altitude) to reach a specific altitude
-3. *Lateral (horizontal) mode*. In this example the current mode is `TRK NAV`, that means the autopilot is navigating along a specific track
-4. *Automation status*. In this example the active automations are `FD` (flight directors), `A/THR` (autothrust) and `AP` (autopilot)
+1. **Thrust mode** - e.g. `SPEED`, meaning autothrust is maintaining a specific airspeed.  
+2. **Vertical mode** - e.g. `CLIMB`, meaning the autopilot is climbing toward a target altitude.  
+3. **Lateral (horizontal) mode** - e.g. `TRK NAV`, meaning the autopilot is following a predefined track.  
+4. **Automation status** - shows which systems are active, e.g. `FD` (flight directors), `A/THR` (autothrust), `AP` (autopilot).
 
 ### Alert display
 
 <img src="img/hud/alert_display.png" alt="The alert display">
 
-Shows alerts in the order of their importance. Alerts are grouped in categories. In this example, there are 4 alerts from categories `AUTO FLT` (autoflight), `THRUST` and `F/CTL` (flight controls)
+Shows active alerts sorted by importance. Alerts are grouped by category. In this example, alerts come from the `AUTO FLT` (autoflight), `THRUST`, and `F/CTL` (flight control) categories.
 
-Below the alert messages advisory text is shown. Text prefixed with a dash indicates an action the player should take to resolve the alert. For example, for the `THRUST LOCKED` alert the suggested action is `THR CTRL KEYS: USE`
+Below the main alert text, advisory messages may appear:
 
-Text not prefixed should be read as additional information or guideline. For example, for the `F/CTL PROTECT LOST` alert the guideline is to `MANEUVER WITH CARE`
+* Text starting with a dash (`-`) indicates an **action the player should take**.  
+  *Example:* For `THRUST LOCKED`, the suggested action is `THR CTRL KEYS: USE`.
 
-[List of all alerts and their meanings](Alerts)
+* Text without a dash provides **additional information or guidance**.  
+  *Example:* For `F/CTL PROTECT LOST`, the guideline is `MANEUVER WITH CARE`.
+
+[Full list of alerts and their meanings](Alerts)
 
 ### Coordinates display
 
 <img src="img/hud/coordinates_display.png" alt="The coordinates display">
 
-Shows the current coordinates. In parentheses there may be a `+` or `-` sign, indicating how the coordinate will change when travelling in the current direction. The numbers to the right of the current coordinates are the target coordinates.
+Shows the current coordinates. A `+` or `-` in parentheses indicates whether each coordinate will increase or decrease when moving in the current direction.  
+The numbers to the right represent the **target coordinates**.
 
 ### Elytra durability display
 
 <img src="img/hud/elytra_durability_display.png" alt="The elytra durability display">
 
-Shows the current elytra durability. The units in which it is shown can be changed in the config screen to one of these options: Percentage, Time (approximate) and Minecraft (raw units as shown in the advanced tooltip)
+Shows the current elytra durability. The display units can be changed in the config screen to one of the following:
 
-If the equipped elytra is unbreakable, `INFN` is shown instead
+* **Percentage**  
+* **Time (approximate)**  
+* **Minecraft units** (raw durability as shown in advanced tooltips)
+
+If the equipped elytra is unbreakable, the display shows `INFN`.
 
 ### Attitude display
 
 <img src="img/hud/attitude_display.png" alt="The attitude display">
 
-Shows an artificial horizon and numbered lines to help orient the player. Lines representing negative attitudes are dashed. When a roll mod is installed, the attitude display also rotates. 
+Shows an artificial horizon and pitch lines to help orient the player. Negative pitch lines are dashed.  
+If a roll mod is installed, the display rotates accordingly.
 
-In addition, there are certain reference marks, shown as two dashes on each side:
-1. 47.5* - maximum safe pitch with no thrust
-2. 2.2* - optimum glide pitch
-3. 38.5* - maximum safe negative pitch
+Reference pitch marks (shown as paired dashes on each side):
+
+1. **47.5°** - maximum safe pitch with no thrust  
+2. **2.2°** - optimum glide pitch  
+3. **38.5°** - maximum safe negative pitch
 
 ### Flight path display
 
 <img src="img/hud/flight_path_display.png" alt="The flight path display">
 
-Shows the actual track and trajectory of the player in form of an aircraft symbol.
+Shows the player’s true movement path using an aircraft-style symbol, indicating trajectory and drift.
 
 ### Flight directors display
 
 <img src="img/hud/flight_directors_display.png" alt="The flight directors display">
 
-Shows one or two lines that direct you based on the selected automation modes. Line up your crosshair such that both lines intersect in the middle to follow the directors.
+Shows one or two guidance bars depending on the active automation modes.  
+Align your crosshair with the intersection of the bars to follow the commanded direction
 
 ### Course deviation display
 
 <img src="img/hud/course_deviation_display.png" alt="The course deviation display">
 
-Shows the deviation from the target course while flying under a flight plan. The horizontal bar represents lateral deviation, the vertical bar represents vertical deviation. The purple rectangle is the target; if the rectangle is left of center, turn left, if the rectangle is above center, pull up.
+Shows deviation from the target course while flying under a flight plan.
+
+* The **horizontal bar** shows lateral deviation.  
+* The **vertical bar** shows vertical deviation.  
+* The **purple rectangle** marks the target.  
+  * If it is left of center, turn left.  
+  * If it is above center, pitch up.
 
 ### Heading display
 
 <img src="img/hud/heading_display.png" alt="The heading display">
 
-Shows the current heading. Below the scale there may be a sign and an axis on which the heading is. Above the scale is the target heading.
+Shows the current heading.  
+Below the scale, a symbol indicates the heading axis.  
+Above the scale, the **target heading** is displayed if available.
 
 ### Status display
 
 <img src="img/hud/status_display.png" alt="The status display display">
 
-Shows contextual status text. In this example the text is:
-* `CLIMB` - the current flight phase
-* `WP DIST: 423` - the distance from the target waypoint (423 blocks)
-* `WP TIME: 0:15` - the approximate time from the target waypoint (15 seconds)
-* `FRWK CNT: 415` - the amount of usable fireworks in the inventory
-* `THR: 18.5%` - the current thrust value (18.5%)
+Shows contextual flight information. Example:
+
+* `CLIMB` - current flight phase  
+* `WP DIST: 423` - distance to the next waypoint (423 blocks)  
+* `WP TIME: 0:15` - estimated time to the waypoint (15 seconds)  
+* `FRWK CNT: 415` - number of usable fireworks in the inventory  
+* `THR: 18.5%` - current thrust setting  
 
 ### Ground speed & vertical speed display
 
 <img src="img/hud/ground_vertical_speed_display.png" alt="The ground speed & vertical speed display">
 
-Shows the current ground speed (horizontal speed) and vertical speed. Negative vertical speed means that the player is descending.
+Shows the current ground (horizontal) speed and vertical speed.  
+Negative vertical speed indicates descent.
 
 ### Altitude display
 
 <img src="img/hud/altitude_display.png" alt="The altitude display">
 
-Shows the current altitude. To the left of the scale is a line that graphically represents vertical speed. Above the scale is the target altitude.
+Shows the current altitude.  
+A vertical line to the left of the scale visually represents vertical speed.  
+The number above the scale is the **target altitude**.
 
 ### Radar altitude display
 
 <img src="img/hud/radar_altitude_display.png" alt="The radar altitude display">
 
-Shows the current "radar altitude" - height above the ground or void. If there's only void below the player, the text `GRND` is replaced with `VOID`. If radar altitude cannot be computed (the current chunk is unloaded, or the player is very high), the flag `R/ALT` is shown
+Shows the current **radar altitude** - height above terrain or void.
+
+* If only void is below, `GRND` is replaced with `VOID`.  
+* If radar altitude cannot be computed (chunk unloaded or altitude too high), the flag `R/ALT` is shown.
