@@ -1,18 +1,22 @@
-FlightAssistant is available on Fabric, Forge (1.20.1) and NeoForge (1.21.1). If your launcher has a built-in mod downloader, please use it, as it will take care of dependencies automatically. Otherwise, you can download FlightAssistant on these platforms:
+FlightAssistant is available on Fabric, Forge (1.20.1) and NeoForge (1.21.1). If your launcher has a built-in mod downloader, it is recommended to use it - dependencies will be handled automatically.
+
+Otherwise, you can download FlightAssistant manually from one of the following platforms:
 * Modrinth: https://modrinth.com/mod/flightassistant
 * GitHub (stable releases): https://github.com/Octol1ttle/FlightAssistant/releases
 * CurseForge: https://www.curseforge.com/minecraft/mc-mods/flightassistant
 
-For information on how to install mods, please consult the documentation for the mod loader you are using:
+For general instructions on installing mods, refer to the documentation for your mod loader:
 * Fabric: https://docs.fabricmc.net/players/
-* NeoForge: https://docs.neoforged.net/user/docs/client
+* Forge & NeoForge: https://docs.neoforged.net/user/docs/client
 
 ## Dependencies
-Before you can launch the game, you must install additional mods:
-* [Architectury API](https://modrinth.com/mod/architectury-api) - this mod provides us with APIs compatible on both mod loaders
+Before launching the game, you must install the following required mods:
+* [Architectury API](https://modrinth.com/mod/architectury-api) - provides cross-loader APIs
   * If you're using Fabric, you also need to install [Fabric API](https://modrinth.com/mod/fabric-api)
-* [YetAnotherConfigLib](https://modrinth.com/mod/yacl) - this mod is what powers FlightAssistant's configurability
-* [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) *(only on Fabric)* or [Kotlin for Forge](https://modrinth.com/mod/kotlin-for-forge) *(only for Forge & NeoForge)* - these mods add support for Kotlin, a programming language used by FlightAssistant
+* [YetAnotherConfigLib](https://modrinth.com/mod/yacl) - powers FlightAssistant's config screen
+* Kotlin Runtime - these mods provide Kotlin support, which FlightAssistant is written in:
+  * [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) *(Fabric only)*
+  * [Kotlin for Forge](https://modrinth.com/mod/kotlin-for-forge) *(only for Forge & NeoForge)*
 
 ### Optional dependencies
-* [Mod Menu](https://modrinth.com/mod/modmenu) *(only on Fabric)* - this mod adds a mod menu which you can use to access FlightAssistant's configuration
+* [Mod Menu](https://modrinth.com/mod/modmenu) *(only on Fabric)* - adds an in-game mod list which you can use to open FlightAssistant’s settings
