@@ -2,9 +2,11 @@
 
 During gameplay, FlightAssistant runs a variety of safety and consistency checks. If a check does not pass, an alert is triggered.
 
-When an alert is triggered, it'll be presented either on the [Alert Display](HUD#Alert display) or below the crosshair, and a sound will play. The volume of alert sounds is adjustable, and it is possible to configure some alerts to only appear visually or only play sound.
+When an alert is triggered, it'll be presented either on the [Alert Display](HUD#Alert display) or below the crosshair, and a sound will play.
 
-Alerts can be hidden and made visible again using keybinds (check the Controls menu)
+As with all other features, alerts and their sound volume are configurable. Most alerts can be disabled or set to only appear visually in case they are too intrusive.
+
+Alerts can be temporarily hidden and made visible again using keybinds (default: `Numpad 0` to hide, `Numpad .` to show)
 
 ## List of alerts
 
