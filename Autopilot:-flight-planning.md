@@ -1,35 +1,71 @@
 ## Introduction
 
-This page will cover the flight planning features in FlightAssistant.
+This page explains the flight planning features in **FlightAssistant**.
 
-Using a flight plan, the autopilot can perform a completely automated flight. However, it is very important to enter data correctly to ensure optimum performance.
+A properly configured flight plan allows the autopilot to perform a fully automated flight. It is critical to enter all data accurately to ensure optimal performance.
 
-The flight plan consists of three sections: departure, enroute, arrival.
+A flight plan consists of **three sections**:
 
-To access the flight plan, open the FlightAssistant Setup Screen (default: `Numpad Enter`) and click on the section you want to view.
+1. **Departure**  
+2. **Enroute**  
+3. **Arrival**
+
+To access the flight plan, open the *FlightAssistant Setup Screen* (default key: **Numpad Enter**) and select the section you want to view.
 
 ### Departure
 
-This section is responsible for the takeoff and initial climb. Enter the departure coordinates, elevation and desired takeoff thrust.
+The Departure section controls the takeoff and initial climb.  
+Here you must enter:
 
-When within 20 blocks of the departure coordinates, the flight phase will switch to `TAKEOFF` (look on the Status Display).
+- Departure coordinates  
+- Elevation** (field elevation)  
+- Desired takeoff thrust
+
+When you are within 20 blocks of the departure coordinates, the autopilot switches the flight phase to **`TAKEOFF`** (visible on the Status Display).
 
 ### Enroute
 
-This section is responsible for the climb to cruise, cruise and descend to approach. It is displayed as an indexed table of waypoints. It is recommended to hover over the legend text and get familiar with the symbols. For each waypoint you must enter the coordinates, target altitude and target speed (if you're using the `F/PLAN` thrust mode). The mod will calculate the distance and approximate time based on the average ground speed.
+The **Enroute** section covers the climb to cruise, cruise, and descent to approach. It is presented as an indexed table of waypoints.
 
-To skip waypoints or go back in the flight plan, hover over the new target and press the DIRECT-TO button.
+It’s recommended to hover over the legend text to learn the symbols used in the table.
+
+For each waypoint, you must enter:
+
+- Coordinates  
+- Target altitude  
+- Target speed (required if using the `F/PLAN` thrust mode)
+
+The mod automatically calculates the distance and estimated time based on average ground speed.
+
+To skip or go back to a waypoint, hover over the desired new target and press the `DIRECT-TO` button.
 
 ### Arrival
 
-This section is responsible for the approach and landing. Similar to Departure, the coordinates, elevation and landing thrust fields are present.
+The **Arrival** section controls the approach and landing. It works similarly to Departure and includes:
 
-#### Minimums
-The Minimums field is responsible for the automated callout `MINIMUM` and increasing the sensitivity of the `BELOW G/S` alert. `ABS` means "absolute", meaning that with minimums set to 103, the `MINIMUM` callout will sound at exactly at Y=103. `REL` means "relative" or above ground. With minimums set to 13, the `MINIMUM` callout will sound at 13 blocks *above the current ground level*
+- Arrival coordinates  
+- Elevation  
+- Landing thrust
 
-#### Go around altitude
+The elevation value is used to calculate the **glide slope** for landing.  
+If the elevation is incorrect, the alert **`F/PLAN ARRIVAL ELEV DISAGREE`** may appear. In that case, you must continue visually or go around and correct the elevation before reattempting the approach.
 
-This field is responsible for autopilot behavior when performing a go around by setting the thrust to TOGA (100%). The autopilot will climb until reaching the go around altitude, then the active waypoint will be set to the Approach Re-Entry Waypoint
+### Minimums
 
-#### Approach Re-Entry Waypoint Index
-This field is responsible for the waypoint that will be set as active after reaching the go around altitude. If this is not
+The **Minimums** field governs the "MINIMUM" callout and adjusts the sensitivity of the `BELOW G/S` alert.
+
+- **ABS** — *Absolute.*  
+  Example: With minimums set to **103**, the “MINIMUM” callout triggers at **Y = 103** exactly.
+
+- **REL** — *Relative to ground.*  
+  Example: With minimums set to **13 (REL)**, the callout triggers **13 blocks above the ground below the aircraft**.
+
+### Go-Around Altitude
+
+This altitude determines autopilot behavior during a go-around (triggered by setting thrust to TOGA, 100%).  
+After TOGA is applied, the autopilot will climb until reaching the go-around altitude, then switch the active waypoint to the Approach Re-Entry Waypoint.
+
+### Approach Re-Entry Waypoint Index
+
+This specifies which waypoint becomes active after reaching the Go-Around Altitude.  
+If the index does **not** refer to a valid waypoint, no change occurs.
