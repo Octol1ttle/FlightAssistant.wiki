@@ -7,7 +7,7 @@
 * [HUD](HUD)
 * [Alerts](Alerts)
 * [Flight protections](Flight-protections)
-* [Autopilot: overview and basics](Autopilot:-overview-and-basics)
+* [Autopilot: overview and basics](Autopilot%3A-overview-and-basics)
 
 ## Russian (русский)
 
