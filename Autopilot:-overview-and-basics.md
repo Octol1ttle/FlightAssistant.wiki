@@ -11,7 +11,7 @@ These components can be used independently or in combination. To enable or disab
 
 Since the automation systems can’t read your mind, you must select the correct modes and input the proper data to achieve the desired result.
 
-All modes can be set to `F/PLAN`, in which case the mode and target will automatically be acquired from your flight plan. For more information on how to create a flight plan, see [Autopilot: flight planning](Autopilot:-flight-planning)
+All modes can be set to `F/PLAN`, in which case the mode and target will automatically be acquired from your flight plan. For more information on how to create a flight plan, see [Autopilot: flight planning](Autopilot%3A-flight-planning)
 
 ### Thrust modes
 
