@@ -1,9 +1,14 @@
 FlightAssistant is available on Fabric, Forge (1.20.1) and NeoForge (1.21.1). If your launcher has a built-in mod downloader, it is recommended to use it - dependencies will be handled automatically.
 
 Otherwise, you can download FlightAssistant manually from one of the following platforms:
-* Modrinth: https://modrinth.com/mod/flightassistant
-* GitHub (stable releases): https://github.com/Octol1ttle/FlightAssistant/releases
-* CurseForge: https://www.curseforge.com/minecraft/mc-mods/flightassistant
+
+<a href="https://modrinth.com/mod/flightassistant">
+  <img src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3.2.0/assets/cozy/available/modrinth_vector.svg"></a>
+<a href="https://github.com/Octol1ttle/FlightAssistant/releases">
+  <img src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3.2.0/assets/cozy/available/github_vector.svg"></a>
+<a href="https://www.curseforge.com/minecraft/mc-mods/flightassistant">
+  <img src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3.2.0/assets/cozy/available/curseforge_vector.svg"></a>
+<br><br>
 
 For general instructions on installing mods, refer to the documentation for your mod loader:
 * Fabric: https://docs.fabricmc.net/players/
