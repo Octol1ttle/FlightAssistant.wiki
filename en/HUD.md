@@ -80,8 +80,8 @@ If a roll mod is installed, the display rotates accordingly.
 Reference pitch marks (shown as paired dashes on each side):
 
 1. **47.5°** - maximum safe pitch with no thrust  
-2. **2.2°** - optimum glide pitch  
-3. **38.5°** - maximum safe negative pitch
+2. **-2.2°** - optimum glide pitch  
+3. **-38.5°** - maximum safe negative pitch
 
 ### Flight path display
 
