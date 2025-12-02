@@ -148,7 +148,7 @@ Clears once a firework successfully boosts the player.
 
 Full text: `FRWK SLOW RESPONSE`
 
-Appears when the **average** firework response time exceeds **0.5 seconds**.
+Appears when the *average* firework response time exceeds **0.5 seconds**.
 
 #### `FRWK SYS FAULT`
 
@@ -172,7 +172,7 @@ F/CTL PITCH LIMIT FAULT
 Appears when the Pitch Computer can no longer compute or enforce pitch limits.
 
 In some cases, pitch limits may stop updating but remain enforced, severely restricting maneuverability.  
-Use **Global Automation Override** until the issue resolves.
+Use the **Global Automation Override** keybind until the issue is resolved.
 
 Clears after resetting the Pitch Computer (may reappear).
 
@@ -198,7 +198,7 @@ Pitch protections are **fully unavailable**.
 
 Recommended limits:
 * Max **positive** pitch: **45°** (avoids stalls)  
-* Max **negative** pitch: **35°** (avoids hazardous descent rates)
+* Max **negative** pitch: **-35°** (avoids hazardous descent rates)
 
 Clears once all related computers are enabled and not faulted.
 
@@ -232,7 +232,7 @@ Clears after entering the correct departure elevation or when elevation cannot b
 
 Full text: `F/PLAN DESCENT TOO STEEP`
 
-Appears when the flight plan contains a descent steeper than **35°**.
+Appears when the flight plan contains a descent steeper than **35 degrees**.
 
 #### `OBSTACLES ON PATH`
 
@@ -259,10 +259,10 @@ Clears after reset (may reappear).
 
 Two variations exist:
 
-1. **Caution** (slow blink, quieter “GLIDE SLOPE” voice)  
+1. **Caution** (slow blink, quieter "GLIDE SLOPE" voice)  
    Appears when descending **> 5 blocks** below the glide slope.
 
-2. **Warning** (fast blink, loud “GLIDE SLOPE” voice)  
+2. **Warning** (fast blink, loud "GLIDE SLOPE" voice)  
    Appears when:
    * The player is closer to the ground than to the glide slope, or  
    * Below minimums **and** > 2.5 blocks below the glide slope.
