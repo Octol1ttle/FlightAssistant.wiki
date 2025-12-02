@@ -371,7 +371,7 @@ Two variations:
 1. **Caution** (slow blink, stick shaker)  
    Appears when angle of attack exceeds **90°**.
 
-2. **Warning** (fast blink, “STALL” voice + cricket)  
+2. **Warning** (fast blink, "STALL" voice + cricket)  
    Appears when angle of attack exceeds **90°** **and** the player is descending **>10 blocks/second**.
 
 ### `THRUST`
