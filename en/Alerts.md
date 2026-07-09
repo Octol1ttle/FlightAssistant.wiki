@@ -411,4 +411,4 @@ THRUST REVERSE NOT SUPPORTED
 ```
 
 Appears when reverse thrust is commanded but the active thrust source does not support it.  
-Set thrust to idle or forward thrust.
+Set thrust to idle or forward thrust. You may also install [Do a Barrel Roll](https://modrinth.com/mod/do-a-barrel-roll/versions) mod to use their thrust system and be able to reverse.
